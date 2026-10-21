@@ -1,0 +1,61 @@
+
+:root {
+    /* Brand Colors */
+    --color-midnight: #0B1220;
+    --color-navy: #14263D;
+    --color-cyan: #16B8C5;
+    --color-off-white: #F5F8FC;
+    --color-slate: #64748B;
+    --color-text-muted: #B4C4D7;
+
+    /* Typography */
+    --font-heading: "Manrope", sans-serif;
+    --font-body: "Inter", sans-serif;
+
+    /* Font Weights */
+    --font-regular: 400;
+    --font-medium: 500;
+    --font-semibold: 600;
+    --font-bold: 700;
+
+    /* Default dark theme */
+    
+        --surface-header: var(--color-midnight);
+        --text-header: var(--color-off-white);
+        --surface-page: var(--color-midnight);
+        --surface-card: var(--color-navy);
+        --text-primary: var(--color-off-white);
+        --text-muted: var(--color-text-muted);
+    }
+    
+    
+    /* Default light theme */
+    :root[data-theme="light"] {
+        --surface-header: var(--color-off-white);
+        --text-header: var(--color-midnight);
+        --surface-page: var(--color-off-white);
+        --surface-card: #FFFFFF;
+        --text-primary: var(--color-midnight);
+         --text-muted: var(--color-slate); 
+        }
+   
+
+    
+
+    /* global resets */
+    *,
+    *::before,
+    *::after {
+        box-sizing: border-box;
+    }
+
+    /* base styles */
+
+    body {
+        margin: 0;
+        font-family: var(--font-body);
+        line-height: 1.6;
+        background-color: var(--surface-page);
+        color: var(--text-primary);
+    }
+

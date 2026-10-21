@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Da Cyber Hub</title>
+  <link rel="stylesheet" href="./css/root.css">
+  <link rel="stylesheet" href="./css/main.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/pages.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap"
+    rel="stylesheet"/>
+<script src="./js/light-dark-mode.js" defer></script>    
+<script src="./js/mobile-menu.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <!-- Company logo -->
+      <a href="index.html" class="site-header__brand" aria-label="Da cyber Hib - Home">
+      
+      <img src="./images/DA Cyber Hub Security Logo.png" 
+      alt="" 
+      class="site-header__logo site-header__logo--dark"/>
+
+      <img src="./images/Da Cyber Hub Shield Logo.png"
+      alt=""
+      class="site-header__logo site-header__logo--light"/>
+      </a>
+    <!-- header controls -->
+    <div class="site-header__actions">
+
+      <!-- dark/light mode -->
+      <button
+        class="site-header__theme-toggle"
+        type="button"
+        aria-label="Switch to light mode">
+        <span aria-hidden="true">☀</span>
+      </button>
+
+      <!-- Hamburger menu -->
+      <button
+        class="site-header__menu-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-navigation">
+
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- backdrop button -->
+    <button
+      class="site-header__backdrop"
+      type="button"
+      aria-label="Close navigation menu"
+      tabindex="-1"
+      hidden>
+    </button>
+
+     <!-- navagation -->
+    <nav id="primary-navigation" class="site-header__nav" inert aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html" class="site-header__link" aria-current="page">Home</a></li>
+        <li><a href="about.html" class="site-header__link" >About Us</a></li>
+        <li><a href="services.html" class="site-header__link" >Services</a></li>
+        <li><a href="contact.html" class="site-header__link" >Contact</a></li>
+        <li>
+          <a href="contact.html#consultation" class="site-header__link site-header__cta">Request a Consultation
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+</body>
+</html>

@@ -1,0 +1,18 @@
+.service-card {
+    position: relative;
+    width: 320px;
+    padding: 2rem;
+    background: lightblue;
+}
+
+.card-content {
+    position: relative;
+    padding: 20px;
+    background: white;
+}
+
+.badge {
+    position: absolute;
+    top: 0;
+    right: 0;
+}
