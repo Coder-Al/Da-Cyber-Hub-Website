@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en"  data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,16 +10,16 @@
   <link rel="stylesheet" href="./css/pages.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap"
-    rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+/>
 <script src="./js/light-dark-mode.js" defer></script>    
 <script src="./js/mobile-menu.js" defer></script>
 </head>
 <body>
   <header class="site-header">
     <!-- Company logo -->
-      <a href="index.html" class="site-header__brand" aria-label="Da cyber Hib - Home">
+      <a href="index.html" class="site-header__brand" aria-label="Da cyber Hub - Home">
       
       <img src="./images/DA Cyber Hub Security Logo.png" 
       alt="" 
@@ -29,6 +29,21 @@
       alt=""
       class="site-header__logo site-header__logo--light"/>
       </a>
+
+      <!-- navagation -->
+    <nav id="primary-navigation" class="site-header__nav" inert aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html" class="site-header__link" aria-current="page">Home</a></li>
+        <li><a href="about.html" class="site-header__link" >About Us</a></li>
+        <li><a href="services.html" class="site-header__link" >Services</a></li>
+        <li><a href="contact.html" class="site-header__link" >Contact</a></li>
+        <li>
+          <a href="contact.html#consultation" class="site-header__link site-header__cta">Request a Consultation
+          </a>
+        </li>
+      </ul>
+    </nav>
+
     <!-- header controls -->
     <div class="site-header__actions">
 
@@ -37,7 +52,14 @@
         class="site-header__theme-toggle"
         type="button"
         aria-label="Switch to light mode">
-        <span aria-hidden="true">☀</span>
+
+        <span class="theme-icon--sun">
+          <i class="fa-solid fa-sun" aria-hidden="true"></i>
+        </span> 
+
+        <span class="theme-icon--moon">
+          <i class="fa-solid fa-moon" aria-hidden="true"></i>
+        </span>
       </button>
 
       <!-- Hamburger menu -->
@@ -62,20 +84,58 @@
       tabindex="-1"
       hidden>
     </button>
-
-     <!-- navagation -->
-    <nav id="primary-navigation" class="site-header__nav" inert aria-label="Main navigation">
-      <ul>
-        <li><a href="index.html" class="site-header__link" aria-current="page">Home</a></li>
-        <li><a href="about.html" class="site-header__link" >About Us</a></li>
-        <li><a href="services.html" class="site-header__link" >Services</a></li>
-        <li><a href="contact.html" class="site-header__link" >Contact</a></li>
-        <li>
-          <a href="contact.html#consultation" class="site-header__link site-header__cta">Request a Consultation
-          </a>
-        </li>
-      </ul>
-    </nav>
   </header>
+
+  <main>
+    <!-- Hero section -->
+    <section class="hero">
+      <div class="hero__content">
+        <h1 class="hero__title">Securing Your Digital Future.</h1>
+        <p class="hero__description">Empowering businesses through cybersecurity consulting, innovative security solutions, and professional training.</p>
+         
+        <!-- Hero CTA -->
+        <div class="hero__actions">
+          <a href="services.html" class="hero__cta">Explore our Services</a>
+          <a href="contact.html" class="hero__cta-secondary">Contact Us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why us -->
+     <section class="why-us">
+      <div class="why-us__intro">
+        <p class="why-us__eyebrow">WHY CHOOSE DA CYBER HUB?</p>
+        <h2 class="why-us__title">Your Partner in Building a Safer Digital Future.</h2>
+        <p class="why-us__description">Cybersecurity is more than technology. It's about protecting what matters, empowering people, and helping organizations navigate an increasingly connected world with confidence.</p>
+      </div>
+
+      <!-- why us cards -->
+      <div class="why-us__grid">
+        <article class="why-us__card">
+          <i class="fa-solid fa-location-dot why-us__icon" aria-hidden="true"></i>
+          <h3 class="why-us__card-title">Understanding Local Needs</h3>
+          <p  class="why-us__card-description">A focus on the cybersecurity challenges facing Bahamian businesses, public institutions, and communities.</p>
+        </article>
+
+        <article class="why-us__card">
+          <i class="fa-solid fa-shield-halved why-us__icon" aria-hidden="true"></i>
+          <h3 class="why-us__card-title">A Proactive Approach</h3>
+          <p  class="why-us__card-description">Emphasizing awareness, preparation, and informed decisions to help organizations strengthen their security posture.</p>
+        </article>
+
+        <article class="why-us__card">
+          <i class="fa-solid fa-users why-us__icon" aria-hidden="true"></i>
+          <h3 class="why-us__card-title">People-Focused Security</h3>
+          <p  class="why-us__card-description">Recognizing that effective cybersecurity depends on informed employees, practical training, and a culture of awareness.</p>
+        </article>
+
+        <article class="why-us__card">
+          <i class="fa-solid fa-handshake why-us__icon" aria-hidden="true"></i>
+          <h3 class="why-us__card-title">Long-Term Resilience</h3>
+          <p  class="why-us__card-description">Focused on helping organizations build confidence, improve preparedness, and work toward long-term digital resilience.</p>
+        </article>
+      </div>
+     </section>
+  </main>
 </body>
 </html>

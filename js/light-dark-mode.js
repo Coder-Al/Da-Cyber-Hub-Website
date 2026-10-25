@@ -12,8 +12,10 @@ const currentTheme = htmlElement.getAttribute('data-theme');
 
   if (currentTheme === 'dark') {
     htmlElement.setAttribute('data-theme','light');
+    themeButton.setAttribute('aria-label', 'switch to light mode');
   } else {
     htmlElement.setAttribute('data-theme','dark');
+    themeButton.setAttribute('aria-label', 'Switch to light mode');
   }
 }
 

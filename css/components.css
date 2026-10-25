@@ -240,6 +240,20 @@
   transition: rotate 300ms ease, opacity 300ms ease, translate 300ms ease;
 }
 
+/* toggle light and dark mode */
+.theme-icon--moon {
+  display: none;
+}
+
+/* light mode */
+:root[data-theme="light"] .theme-icon--sun {
+  display: none;
+}
+
+:root[data-theme="light"] .theme-icon--moon{
+  display: block;
+}
+
 /* x icon rotation */
 
 .site-header__menu-toggle.is-open span:nth-child(1) {
@@ -259,16 +273,42 @@
 /* header - larger screens */
 
 @media(min-width: 900px) {
-  .site-header {
+  .site-header__menu-toggle {
+    display: none;
+  }
 
+  .site-header {
+    grid-template-columns: auto 1fr auto;
+    column-gap: 2rem ;
+  }
+
+  .site-header__nav {
+    position: static;
+    width: auto;
+    transform: none;
+    height: auto;
+    background-color: transparent;
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: end;
+  }
+
+  .site-header__actions {
+    grid-column: 3;
+    grid-row: 1;
+  }
+
+  .site-header__brand {
+    grid-column: 1;
+    grid-row: 1;
   }
 
   .site-header__nav ul {
-
+    flex-direction: row;
   }
 
-  .site-header__menu-toggle {
-
+  .site-header__link.site-header__cta {
+    padding: 0.3rem 0.875rem;
   }
 }
 
