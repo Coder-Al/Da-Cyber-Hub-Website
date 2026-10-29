@@ -8,6 +8,8 @@
     --color-slate: #64748B;
     --color-hero: color: #CBD5E1;
     --color-text-muted: #B4C4D7;
+    --color-deep-navy: #101D30;
+    --color-aqua: rgb(0, 255,255);
 
     /* Typography */
     --font-heading: "Manrope", sans-serif;
@@ -59,4 +61,25 @@
         background-color: var(--surface-page);
         color: var(--text-primary);
     }
+
+    /* section class divider */
+
+    .section-divider {
+  position: relative;
+}
+
+.section-divider::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 5%;
+  width: 90%;
+  height: 2px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    var(--color-cyan),
+    transparent
+  );
+}
 
