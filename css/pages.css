@@ -947,3 +947,12 @@ color: var(--color-off-white);
     justify-content: space-between;
   }
 }
+
+/* page effect */
+.site-header__link[aria-current="page"] {
+  color: var(--color-cyan);
+}
+
+.site-header__link[aria-current="page"]::after {
+  transform: scaleX(1);
+}
