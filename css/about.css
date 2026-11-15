@@ -258,10 +258,18 @@
   padding: 2rem;
 }
 
-.core-values__icon {
+.fa-solid.core-values__icon {
   color: var(--color-cyan);
   font-size: 2rem;
-  margin-bottom: 1.25rem;
+  margin-bottom: 1.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  margin-inline: auto;
+  border-radius: 50%;
+  background-color: rgba(22, 184, 197, 0.12);
 }
 
 .core-values__card-title {
@@ -308,3 +316,140 @@
   }
 }
 
+/* Leadership CTA */
+.about-next {
+  background-color: var(--color-midnight);
+  color: var(--color-off-white);
+  padding: 4rem 1.25rem 5rem;
+}
+
+.about-next__container {
+  max-width: 1000px;
+  margin-inline: auto;
+  padding: 3.5rem 1.5rem;
+  border-radius: 16px;
+  border: 1px solid rgba(22, 184, 197, 0.30);
+  background: linear-gradient(
+    135deg,
+    #14263D,
+    #101D30);
+  text-align: center;
+  color: var(--color-off-white);  
+}
+
+.about-next__icon {
+  color: var(--color-cyan);
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  margin-inline: auto;
+  border-radius: 50%;
+  background-color: rgba(22, 184, 197, 0.12);
+}
+
+.about-next__eyebrow {
+  color: var(--color-cyan);
+  font-size: 0.875rem;
+  font-family: var(--font-body);
+  font-weight: var(--font-semibold);
+  margin-bottom: 1.25rem;
+}
+
+.about-next__title {
+  color: var(--color-off-white);
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  font-family: var(--font-heading);
+  font-weight: var(--font-bold);
+  line-height: 1.2;
+  margin-bottom: 1.25rem;
+}
+
+.about-next__description {
+  color: var(--color-text-muted);
+  font-size: 1rem;
+  font-family: var(--font-body);
+  font-weight: normal;
+  line-height: 1.7;
+  max-width: 650px;
+  margin-inline: auto;
+}
+
+/* CTA buttons universal styles*/
+.about-next__primary, .about-next__secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.875rem 1.75rem;
+  border-radius: 6px;
+  font-weight: var(--font-semibold);
+  text-decoration: none;
+  text-align: center;
+  transition: background-color 200ms ease, color 200ms ease, transform 200ms ease;
+}
+
+/* CTA primary button and secondary*/
+.about-next__primary {
+  background-color: var(--color-cyan);
+  color: var(--color-midnight);
+  border: none;
+  cursor: pointer;
+}
+
+.about-next__primary:hover {
+  background-color: var(--color-off-white);
+}
+
+.about-next__secondary {
+  background-color: transparent;
+  color: var(--color-off-white);
+  border: 1px solid var(--color-cyan);
+  cursor: pointer;
+}
+
+.about-next__primary:hover, .about-next__secondary:hover {
+  transform: translateY(-2px);
+}
+
+.about-next__primary:active {
+  transform: translateY(2px);
+  background-color: var(--color-cyan);
+}
+
+.about-next__secondary:hover {
+  background-color: var(--color-cyan);
+  color: var(--color-midnight);
+}
+
+.about-next__secondary:active {
+  transform: translateY(2px);
+  background-color: var(--color-midnight);
+  color: var(--color-off-white);
+}
+
+.about-next__primary:focus-visible, .about-next__secondary:focus-visible {
+  outline: 2px solid var(--color-cyan);
+  outline-offset: 4px;
+  border-radius: 6px;
+}
+
+/* CTA buttons actions */
+
+.about-next__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-next__primary,
+  .about-next__secondary {
+    transition: none;
+  }
+}
