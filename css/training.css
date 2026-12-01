@@ -1,0 +1,201 @@
+.training-banner {
+  min-height: 65vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 1.25rem;
+  background-image: linear-gradient(
+    90deg,
+    rgba(11, 18, 32, 0.85),
+    rgba(11, 18, 32, 0.55)
+  ),
+  url("../images/Cybersecurity-Awareness-Training.webp");
+  background-size: cover;
+  background-position: center 5%;
+  background-repeat: no-repeat;
+}
+
+.training-banner__content {
+  max-width: 1100px;
+  width: 100%;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.training-banner__eyebrow {
+  color: var(--color-cyan);
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  font-weight: var(--font-semibold);
+  letter-spacing: 0.2em;
+  line-height: 1.2;
+  margin-bottom: 1.3rem;
+}
+
+.training-banner__title {
+  color: var(--color-off-white);
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: var(--font-bold);
+  line-height: 1.2;
+  margin-bottom: 1.3rem;
+}
+
+.training-banner__description {
+  color: var(--color-text-muted);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: normal;
+  line-height: 1.7;
+  max-width: 650px;
+  margin-inline: auto;
+}
+
+/* hero-glow */
+.training-banner {
+  animation:
+    heroReveal 900ms ease-out both,
+    cyberGlow 6s ease-in-out infinite;
+}
+
+.training-banner__eyebrow,
+.training-banner__description {
+  animation: heroReveal 900ms ease-out both;
+}
+
+/* motion prefers */
+@media (prefers-reduced-motion: reduce) {
+  .training-banner__title,
+  .training-banner__description,
+  .training-banner__eyebrow
+   {
+    animation: none;
+  }
+}
+
+.training-importance {
+  padding: 3rem 1.25rem;
+  background-color: var(--color-midnight);
+}
+
+.training-importance__container {
+  max-width: 100%;
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+}
+
+/* desktop breakpoint */
+@media (min-width: 900px) {
+  .training-importance__container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+  }
+}
+
+.training-importance__eyebrow {
+  color: var(--color-cyan);
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  font-weight: var(--font-semibold);
+  line-height: 1.2;
+  letter-spacing: 0.2em;
+  margin-bottom: 1.5rem;
+}
+
+.training-importance__title {
+  color: var(--color-off-white);
+  font-family: var(--font-heading);
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  font-weight: var(--font-bold);
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+}
+
+.training-importance__description {
+  color: var(--color-text-muted);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: normal;
+  line-height: 1.7;
+}
+
+.training-importance__benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.training-benefit {
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr);
+  column-gap: 1.25rem;
+  background: var(--color-navy);
+  border: 1px solid rgba(22, 184, 197, 0.25);
+  border-radius: 14px;
+  padding: 1.5rem;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  transition: border-color 250ms ease, box-shadow 250ms ease;
+}
+
+.training-benefit:hover {
+  border-color: rgba(22, 184, 197, 0.65);
+  box-shadow: 0 8px 24px rgba(22, 184, 197, 0.10);
+}
+
+.training-benefit::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("../images/Deep-Navy-Network-Pattern.webp");
+  opacity: 0.55;
+  z-index: -1;
+  pointer-events: none;
+  transition: opacity 300ms ease;
+}
+
+.training-benefit:hover::before {
+  opacity: 0.85;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .training-benefit::before {
+    transition: none;
+  }
+}
+
+.training-benefit__icon {
+  height: 52px;
+  width: 52px;
+  display: flex;
+  background: var(--color-navy);
+  border: 1px solid var(--color-cyan);
+  border-radius: 12px;
+  color: #22F0F0;
+  font-size: 2rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.training-benefit__title {
+  color: var(--color-off-white);
+  font-family: var(--font-heading);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: var(--font-semibold);
+}
+
+.training-benefit__description {
+  color: var(--color-text-muted);
+  font-family: var(--font-body);
+  font-weight: normal;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.training-benefit__title,
+.training-benefit__description {
+  grid-column: 2;
+}

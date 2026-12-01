@@ -43,10 +43,12 @@
       <!-- navagation -->
     <nav id="primary-navigation" class="site-header__nav" inert aria-label="Main navigation">
       <ul>
-        <li><a href="index.html" class="site-header__link" aria-current="page">Home</a></li>
-        <li><a href="about.html" class="site-header__link" aria-current="page">About Us</a></li>
-        <li><a href="services.html" class="site-header__link" >Services</a></li>
-        <li><a href="contact.html" class="site-header__link" >Contact</a></li>
+        <li><a href="../index.html" class="site-header__link">Home</a></li>
+        <li><a href="about.html" class="site-header__link">About Us</a></li>
+        <li><a href="../html/leadership.html" class="site-header__link" aria-current="page">Leadership</a></li>
+        <li><a href="services.html"
+          class="site-header__link">Services</a></li>
+        <li><a href="contact.html" class="site-header__link">Contact</a></li>
         <li>
           <a href="contact.html#consultation" class="site-header__link site-header__cta">Request a Consultation
           </a>
@@ -97,21 +99,6 @@
   </header>
 
   <main>
-
-     <!-- Hero section -->
-    <section class="hero">
-      <div class="hero__content">
-        <h1 class="hero__title">Securing Your Digital Future.</h1>
-        <p class="hero__description">Empowering businesses through cybersecurity consulting, innovative security solutions, and professional training.</p>
-         
-        <!-- Hero CTA -->
-        <div class="hero__actions">
-          <a href="services.html" class="hero__cta">Explore our Services</a>
-          <a href="contact.html" class="hero__cta-secondary">Contact Us</a>
-        </div>
-      </div>
-    </section>
-
     <!-- leadership hero -->
      <section class="leadership-hero section-divider">
       <div class="leadership-hero__content">
@@ -132,7 +119,7 @@
         <div class="leadership-team__profiles">
           <article class="leadership-team__profile">
             <div class="leadership-team__photo">
-              <img src="../images/Ancel Pratt.JPG" class="leadership-team__image"/>
+              <img src="../images/Ancel Pratt.webp" class="leadership-team__image"/>
             </div>
 
             <!-- First leader -->
@@ -152,26 +139,33 @@
               <!-- team divider -->
               <div class="leadership-team__divider" aria-hidden="true"></div>
 
-              <div class="leadership-team__bio">
-                <p class="leadership-team__summary">
-                  Mr. Ancel Pratt is an accomplished cybersecurity professional with extensive experience developing, implementing, and overseeing enterprise cybersecurity and governance programs across multiple industries.
+              <details class="leadership-team__expand">
+                <summary class="leadership-team__expand-toggle">
+                  <span class="leadership-team__read">Read Full Biography</span>
+                  <span class="leadership-team__close">Show Less</span>
+                </summary>
+
+                 <div class="leadership-team__bio">
+                  <p>
+                    Mr. Ancel Pratt is an accomplished cybersecurity professional with extensive experience developing, implementing, and overseeing enterprise cybersecurity and governance programs across multiple industries.
+                  </p>
+
+                  <p>
+                    He currently serves as the Cyber Security Manager at the National Insurance Board (NIB) of The Bahamas, where he leads cybersecurity strategy, governance, risk management, compliance initiatives, and the continued development of the organization's cybersecurity framework.
+                  </p>  
+
+                <p>
+                  Mr. Pratt holds a Bachelor of Science in Computer Information Systems from Saint Augustine's University in Raleigh, North Carolina. His professional experience spans information technology, enterprise risk management, digital transformation, business continuity, and cybersecurity leadership.
                 </p>
 
-                <p class="leadership-team__summary">
-                  He currently serves as the Cyber Security Manager at the National Insurance Board (NIB) of The Bahamas, where he leads cybersecurity strategy, governance, risk management, compliance initiatives, and the continued development of the organization's cybersecurity framework.
-                </p>  
+                <p>
+                  As an entrepreneur passionate about innovation and business development, Mr. Pratt is helping advance Da Cyber Hub's mission to strengthen cybersecurity awareness, governance, digital resilience, and incident response capabilities throughout The Bahamas.
+                </p>
 
-              <p>
-                Mr. Pratt holds a Bachelor of Science in Computer Information Systems from Saint Augustine's University in Raleigh, North Carolina. His professional experience spans information technology, enterprise risk management, digital transformation, business continuity, and cybersecurity leadership.
-              </p>
-
-              <p class="leadership-team__summary">
-                As an entrepreneur passionate about innovation and business development, Mr. Pratt is helping advance Da Cyber Hub's mission to strengthen cybersecurity awareness, governance, digital resilience, and incident response capabilities throughout The Bahamas.
-              </p>
-
-              <p class="leadership-team__summary">
-                He is also actively involved in civic and community initiatives, including mentoring aspiring professionals and supporting youth development. His vision is to help position The Bahamas as a regional leader in cybersecurity preparedness and digital resilience.</p>
+                <p>
+                  He is also actively involved in civic and community initiatives, including mentoring aspiring professionals and supporting youth development. His vision is to help position The Bahamas as a regional leader in cybersecurity preparedness and digital resilience.</p>
               </div>
+              </details>
             </div>
           </article>
         
@@ -179,56 +173,163 @@
         <!-- second Profile -->
         <article class="leadership-team__profile">
           <div class="leadership-team__photo">
-            <img scr="" class="leadership-team__image"/>
+            <img src="" class="leadership-team__image"/>
             </div>
 
           <div class="leadership-team__details">
-              <p class="leadership-team__label">LEADERSHIP PROFILE 03</p>
-              <h3 class="leadership-team__name">Leader's Name</h3>
-              <p class="leadership-team__role">Official title</p>
+            <h3 class="leadership-team__name">Barron M.L. Ferguson</h3>
+            <p class="leadership-team__role">Financial Executive & Governance Leader</p>
+            <p class="leadership-team__summary">A financial executive and governance leader with more than two decades of experience spanning public accounting, multinational corporate leadership, enterprise risk management, and independent advisory services.</p>
 
-              <div class="leadership-team__bio">
-                <p>Professional background, qualifications, and areas of expertise.</p>
-              </div>
+               <!-- Areas of expertise -->
+            <ul class="leadership-team__expertise" aria-label="Areas of expertise">
+                  <li class="leadership-team__skill">Financial Governance</li>
+                 <li class="leadership-team__skill">Enterprise Risk Management</li>
+                  <li class="leadership-team__skill">Strategic Financial Leadership</li>
+            </ul> 
+
+              <!-- team divider -->
+              <div class="leadership-team__divider" aria-hidden="true"></div>
+
+                <details class="leadership-team__expand">
+                  <summary class="leadership-team__expand-toggle">
+                  <span class="leadership-team__read">Read Full Biography</span>
+                  <span class="leadership-team__close">Show Less</span>
+                 </summary>
+
+                 <div class="leadership-team__bio">
+                  <p>Barron M.L. Ferguson is a dual-credentialed financial executive and governance leader with more than two decades of professional experience spanning public accounting, multinational corporate leadership, and independent financial advisory services. He is a United States Certified Public Accountant (CPA) and a Chartered Accountant (CA) in The Bahamas.</p>
+
+                  <p>He earned his Bachelor of Business Administration in Accounting from the University of Miami, receiving recognition on the President's and Provost's Honor Rolls. His career began at PricewaterhouseCoopers Nassau, where he served as an external auditor for government corporations, financial institutions, and publicly listed companies.</p>
+                  
+                  <p>Barron subsequently held senior financial leadership positions at J.S. Johnson & Company Limited and Insurance Management (Bahamas) Limited, where he contributed to significant improvements in revenue performance, collections, and financial operations.</p>
+                  
+                  <p>He later served as Chief Financial Officer of IBM Caribbean North Division, overseeing multimillion-dollar budgets, financial planning, revenue forecasting, treasury management, internal controls, and regional financial reporting. He subsequently served as IBM's Caribbean Business Controls Leader, providing oversight of enterprise internal controls, risk assessments, and governance practices throughout the region.</p>
+                  
+                  <p>Since 2015, Barron has operated as an independent financial consultant, providing strategic financial management, governance advisory, reporting, and business controls services to organizations throughout The Bahamas.</p>
+                  
+                  <p>Beyond his professional career, he has held leadership and financial stewardship positions in civic, religious, and professional organizations, including serving as Past President of the Rotary Club of West Nassau. His extensive financial and governance experience reflects a commitment to accountability, strategic decision-making, and responsible organizational leadership.</p>
+                 </div>
+                </details>
             </div>
         </article>
 
         <!-- Third Profile -->
-         <article class="leadership-team__profile">
-            <div class="leadership-team__photo">
-              <img scr="" class="leadership-team__image"/>
-            </div>
-            
+          <article>
             <div class="leadership-team__details">
-              <p class="leadership-team__label">LEADERSHIP PROFILE 03</p>
-              <h3 class="leadership-team__name">Leader's Name</h3>
-              <p class="leadership-team__role">Official title</p>
+              <h3 class="leadership-team__name">Mr. Eardley Grant</h3>
+              <p class="leadership-team__role">Information Assurance & Cybersecurity Educator</p>
 
-              <div class="leadership-team__bio">
-                <p>Professional background, qualifications, and areas of expertise.</p>
+              <p class="leadership-team__summary">An information systems educator and experienced IT professional specializing in cybersecurity, information assurance, emerging technologies, and the development of technology solutions for Small Island Developing States.</p>
+
+              <!-- Areas of expertise -->
+              <ul class="leadership-team__expertise" aria-label="Areas of expertise">
+                <li class="leadership-team__skill">Information Assurance</li>
+                 <li class="leadership-team__skill">Cybersecurity Education</li>
+                  <li class="leadership-team__skill">IT Infrastructure</li>
+              </ul> 
+
+              <!-- team divider -->
+              <div class="leadership-team__divider" aria-hidden="true"></div>
+
+              <details class="leadership-team__expand">
+                <summary class="leadership-team__expand-toggle">
+                  <span class="leadership-team__read">Read Full Biography</span>
+                  <span class="leadership-team__close">Show Less</span>
+                </summary>
+
+                 <div class="leadership-team__bio">
+                  <p>
+                    Mr. Eardley Grant is an experienced information technology professional and educator with expertise in cybersecurity, information assurance, IT infrastructure, and emerging technologies.
+                  </p>
+
+                  <p>
+                    Since 2016, he has served as an Assistant Professor in Computer Information Systems within the College of Business at the University of The Bahamas. In this role, he has participated in the development of the University's Bachelor of Arts in Information Assurance program, helping advance cybersecurity education and professional development in The Bahamas.
+                  </p>  
+
+                  <p>
+                    Before entering academia, Mr. Grant served as Senior IT Manager at Campbell Shipping Ltd., where he was responsible for developing, deploying, and managing IT infrastructure supporting the company's international operations across The Bahamas, India, and the Philippines.
+                  </p>
+
+                  <p>
+                    His academic and research interests include cybersecurity, the Internet of Things (IoT), smart systems, and Low Power Wide Area Networks (LoRaWAN). He is particularly interested in applying principles of Nissology to understand the impact of technology on Small Island Developing States.
+                  </p>
+
+                  <p>
+                    Mr. Grant holds a Master of Science in Information Assurance from Norwich University in Vermont and a Postgraduate Diploma in Telecommunications Law from the University of Strathclyde in Scotland. He has also earned numerous industry security certifications.
+                  </p>
+
+                  <p>
+                    As a public-interest technologist, he is committed to strengthening relationships between academic institutions and industry while advancing practical technology solutions and cybersecurity knowledge.
+                  </p>
               </div>
+              </details>
             </div>
           </article>
 
           <!-- Forth Profile -->
         <article class="leadership-team__profile">
           <div class="leadership-team__photo">
-            <img scr="" class="leadership-team__image"/>
-          </div>
+            <img src="" class="leadership-team__image"/>
+            </div>
 
           <div class="leadership-team__details">
-              <p class="leadership-team__label">LEADERSHIP PROFILE 03</p>
-              <h3 class="leadership-team__name">Leader's Name</h3>
-              <p class="leadership-team__role">Official title</p>
+            <h3 class="leadership-team__name">Mr. Stephen George Greenslade</h3>
+            <p class="leadership-team__role">Business Leader & Security Professional</p>
+            <p class="leadership-team__summary">An experienced security professional and entrepreneur with a background in law enforcement, corporate security management, business development, and organizational leadership.</p>
 
-              <div class="leadership-team__bio">
-                <p>Professional background, qualifications, and areas of expertise.</p>
-              </div>
+               <!-- Areas of expertise -->
+            <ul class="leadership-team__expertise" aria-label="Areas of expertise">
+                  <li class="leadership-team__skill">Corporate Security</li>
+                 <li class="leadership-team__skill">Business Leadership</li>
+                  <li class="leadership-team__skill">Security Risk Management</li>
+            </ul> 
+
+              <!-- team divider -->
+              <div class="leadership-team__divider" aria-hidden="true"></div>
+
+                <details class="leadership-team__expand">
+                  <summary class="leadership-team__expand-toggle">
+                  <span class="leadership-team__read">Read Full Biography</span>
+                  <span class="leadership-team__close">Show Less</span>
+                 </summary>
+
+                 <div class="leadership-team__bio">
+                  <p>Barron M.L. Ferguson is a dual-credentialed financial executive and governance leader with more than two decades of professional experience spanning public accounting, multinational corporate leadership, and independent financial advisory services. He is a United States Certified Public Accountant (CPA) and a Chartered Accountant (CA) in The Bahamas.</p>
+
+                  <p>He earned his Bachelor of Business Administration in Accounting from the University of Miami, receiving recognition on the President's and Provost's Honor Rolls. His career began at PricewaterhouseCoopers Nassau, where he served as an external auditor for government corporations, financial institutions, and publicly listed companies.</p>
+                  
+                  <p>Barron subsequently held senior financial leadership positions at J.S. Johnson & Company Limited and Insurance Management (Bahamas) Limited, where he contributed to significant improvements in revenue performance, collections, and financial operations.</p>
+                  
+                  <p>He later served as Chief Financial Officer of IBM Caribbean North Division, overseeing multimillion-dollar budgets, financial planning, revenue forecasting, treasury management, internal controls, and regional financial reporting. He subsequently served as IBM's Caribbean Business Controls Leader, providing oversight of enterprise internal controls, risk assessments, and governance practices throughout the region.</p>
+                  
+                  <p>
+
+                  </p>
+                  
+                  <p>
+                   
+                  </p>
+                 </div>
+                </details>
             </div>
         </article>
       </div>
     </div>
      </section>
+
+     <!-- Leadership CTA -->
+      <section class="leadership-cta section-divider">
+        <div class="leadership-cta__container">
+          <div class="leadership-cta__icon">
+            <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+          </div>
+
+          <h2 class="leadership-cta__title">Expertise You Can Trust. Protection You Can Count On.</h2>
+          <p class="leadership-cta__description">Connect with Da Cyber Hub to discuss your cybersecurity challenges and discover how our team can support your organization.</p>
+          <a href="contact.html" class="leadership-cta__button">Request a Consultation</a>
+        </div>
+      </section>
   </main>
 
 <!-- Footer -->
