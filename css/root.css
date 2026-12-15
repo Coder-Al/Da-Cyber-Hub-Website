@@ -83,3 +83,32 @@
   );
 }
 
+/* universal icon styling */
+.icon-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 56px;
+  height: 56px;
+
+  background: linear-gradient(
+    145deg,
+    #063747,
+    #0B1220
+  );
+
+  border: 1px solid rgba(22, 184, 197, 0.65);
+  border-radius: 12px;
+
+  color: #22F0F0;
+  font-size: 2rem;
+
+  box-shadow:
+    0 0 12px rgba(22, 184, 197, 0.18),
+    inset 0 0 14px rgba(22, 184, 197, 0.08);
+}
+
+.icon-box i {
+  filter: drop-shadow(0 0 7px rgba(34, 240, 240, 0.45));
+}

@@ -127,6 +127,7 @@
   gap: 1.25rem;
 }
 
+/* training benefit */
 .training-benefit {
   display: grid;
   grid-template-columns: 52px minmax(0, 1fr);
@@ -178,6 +179,21 @@
   font-size: 2rem;
   justify-content: center;
   align-items: center;
+  transition: border-color 250ms ease, box-shadow 250ms ease;
+}
+
+/* icon glow */
+.training-benefit__icon i {
+  filter: drop-shadow(
+    0 0 7px rgba(34, 240, 240, 0.10)
+  );
+}
+  .training-benefit__icon {
+  border-color: rgba(34, 240, 240, 0.60);
+
+  box-shadow:
+    0 0 20px rgba(22, 184, 197, 0.3),
+    inset 0 0 18px rgba(22, 184, 197, 0.1);
 }
 
 .training-benefit__title {
@@ -198,4 +214,378 @@
 .training-benefit__title,
 .training-benefit__description {
   grid-column: 2;
+}
+
+/* training topics */
+.training-topics {
+  padding: 3rem 1.25rem;
+  background-color: var(--color-deep-navy);
+}
+
+.training-topics__container {
+  max-width: 1100px;
+  width: 100%;
+  margin-inline: auto;
+}
+
+.training-topics__intro {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.training-topics__eyebrow {
+  color: var(--color-cyan);
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  font-weight: var(--font-semibold);
+  letter-spacing: 0.2em;
+  line-height: 1.2;
+  margin-bottom: 1.3rem;
+}
+
+.training-topics__title {
+  color: var(--color-off-white);
+  font-family: var(--font-heading);
+  font-size: clamp(1.75rem, 3vw, 3rem);
+  font-weight: var(--font-bold);
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+}
+
+.training-topics__description {
+  color: var(--color-text-muted);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: normal;
+  line-height: 1.7;
+  max-width: 650px;
+  margin-inline: auto;
+}
+
+.training-topics__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+/* training image */
+.training-topic {
+  background-color: var(--color-navy);
+  border: 1px solid var(--color-cyan);
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.training-topic__media {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+
+.training-topic__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.training-topic__content {
+  padding: 1.5rem;
+  flex: 1;
+}
+
+.training-topic__title {
+  color: var(--color-off-white);
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: var(--font-bold);
+  line-height: 1.3;
+  margin-bottom: 0.75rem;
+}
+
+.training-topic__description {
+  color: var(--color-text-muted);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: normal;
+  line-height: 1.7;
+}
+
+.training-topic__media img {
+  transition: transform 350ms ease;
+}
+
+.training-topic:hover .training-topic__media img {
+  transform: scale(1.02);
+}
+
+.training-topic {
+  transition:
+    border-color 250ms ease,
+    box-shadow 250ms ease;
+}
+
+.training-topic:hover {
+  border-color: rgba(22, 184, 197, 0.65);
+  box-shadow: 0 10px 28px rgba(22, 184, 197, 0.10);
+}
+
+/* desktop and table reponsiveness */
+@media (min-width: 768px) {
+  .training-topics__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* reduce motion */
+@media (prefers-reduced-motion: reduce) {
+  .training-topic,
+  .training-topic__media img {
+    transition: none;
+  }
+
+  .training-topic:hover .training-topic__media img {
+    transform: none;
+  }
+}
+
+.training-topic__icon {
+  margin-bottom: 1rem;
+}
+
+/* video section */
+.training-videos {
+  padding: 5rem 1.25rem;
+  background-color: var(--color-midnight);
+}
+
+.training-videos__container {
+  max-width: 1100px;
+  width: 100%;
+  margin-inline: auto;
+}
+
+.training-videos__intro {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.training-videos__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+/* video card and media */
+.video-card {
+  background: var(--color-navy);
+  border: 1px solid rgba(22, 184, 197, 0.25);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.video-card__media {
+  aspect-ratio: 16 / 9;
+  display: grid;
+  place-items: center;
+  background-color: var(--color-deep-navy);
+}
+
+.video-card__play {
+  width: 56px;
+  height: 56px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1px solid var(--color-cyan);
+  background-color: var(--color-deep-navy);
+  color: #22F0F0;
+  font-size: 1.25rem;
+}
+
+/* video title and stauts */
+.video-card__content {
+  padding: 1.5rem;
+}
+
+.video-card__title {
+  font-family: var(--font-heading);
+  color: var(--color-off-white);
+  font-weight: var(--font-semibold);
+  font-size: 1.15rem;
+}
+
+.video-card__status {
+  color: var(--color-text-muted);
+  font-family: var(--font-body);
+  font-weight: normal;
+  font-size: 0.875rem;
+}
+
+/* actions button and icons */
+.training-videos__actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 3rem;
+}
+
+.training-videos__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 1rem 1.5rem;
+  background-color: var(--color-navy);
+  border: 1px solid var(--color-cyan);
+  border-radius: 12px;
+  color: var(--color-off-white);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: var(--font-semibold);
+  text-decoration: none;
+  transition: background-color 250ms ease, color 250ms ease, transform 250ms ease, box-shadow 250ms ease;
+}
+
+/* training vidoes hover, active, and animations/glow */
+.training-videos__link:hover, .training-cta__button:hover {
+  background-color: var(--color-cyan);
+  color: var(--color-midnight);
+  cursor: pointer;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(22, 184, 197, 0.20);
+}
+
+.training-videos__link:active, .training-cta__button:active {
+  transform: translateY(1px);
+}
+
+/* training vidoes focus state */
+.training-videos__link:focus-visible, .training-cta__button:focus-visible {
+  outline: 4px solid var(--color-cyan);
+  outline-offset: 4px;
+}
+
+/* motion reduction */
+@media (prefers-reduced-motion: reduce) {
+  .training-videos__link {
+    transition: none;
+  }
+
+  .training-videos__link:hover,
+  .training-videos__link:active {
+    transform: none;
+  }
+}
+
+
+/* desktop, tablet, larger screens */
+@media (min-width: 768px) {
+  .training-videos__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1000px) {
+  .training-videos__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* training cta */
+.training-cta {
+  padding: 3rem 1.25rem;
+  background-color: var(--color-midnight);
+}
+
+.training-cta__container {
+  max-width: 1100px;
+  width: 100%;
+  margin-inline: auto;
+  padding: 3rem 2rem;
+  background: var(--color-deep-navy);
+  border-radius: 16px;
+  text-align: center;
+}
+
+.training-cta__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.5rem;
+  color: var(--color-cyan);
+  font-size: 1.75rem;
+}
+
+.training-cta__eyebrow {
+  color: var(--color-cyan);
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  font-weight: var(--font-semibold);
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+}
+
+.training-cta__title {
+  color: var(--color-off-white);
+  font-family: var(--font-heading);
+  font-size: clamp(1.75rem, 3vw, 3rem);
+  font-weight: var(--font-bold);
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+}
+
+.training-cta__description {
+  color: var(--color-text-muted);
+  font-family: var(--font-body);
+  font-weight: normal;
+  font-size: 1rem;
+  line-height: 1.7;
+  max-width: 650px;
+  margin: 0 auto 2.5rem;
+}
+
+.training-cta__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 1rem 1.5rem;
+  background-color: var(--color-navy);
+  border: 1px solid var(--color-cyan);
+  border-radius: 12px;
+  color: var(--color-off-white);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: var(--font-semibold);
+  text-decoration: none;
+  transition: background-color 250ms ease, color 250ms ease, transform 250ms ease, box-shadow 250ms ease;
+}
+
+/* button arrow animation  */
+.header-cta__button i {
+  display: inline-block;
+  transition: transfrom 250ms ease;
+}
+
+.training-cta__button:hover i, .training-cta__button:focus-visible i {
+  transform: translateX(5px)
+}
+
+.training-cta__button:active {
+  transform: translateX(2px);
+}
+
+/* training-cta motion reduction */
+@media (prefers-reduced-motion: reduce) {
+  .training-cta__button,
+  .training-cta__button i {
+    transition: none;
+  }
+
+  .training-cta__button:hover i,
+  .training-cta__button:focus-visible i,
+  .training-cta__button:active i {
+    transform: none;
+  }
 }
