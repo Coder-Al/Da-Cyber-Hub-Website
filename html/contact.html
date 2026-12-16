@@ -8,21 +8,63 @@
   <link href="../css/practice.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
-  <button class="new">news</button>
+  <main>
+      <!-- contact hero -->
+    <section class="contact-banner">
+        <div class="contact-banner__content">
+            <p class="contact-banner__eyebrow">GET IN TOUCH</p>
+            <h1 class="contact-banner__title">Let's Strengthen Your Cybersecurity</h1>
+            <p class="contact-banner__description">Connect with Da Cyber Hub to discuss your organization's cybersecurity needs.</p>
+        </div>
+    </section>
 
-  
-<div class="service-card">
-    <span class="badge">POPULAR</span>
+    <!-- conatct section-->
+     <section class="contact-section section-divier">
+      <div class="contact-section__container">
+        <div class="contact-form">
+          <h2 class="contact-form__title"></h2>
+          <form class="contact-form__fields">
+            <div class="contact-form__group">
+              <label for="full-name">Enter your full name</label>
+              <input type="text" id="full-name" name="fullName" required autocomplete="name">
+            </div>
 
-    <h2>Cybersecurity Risk Assessment</h2>
-    <p>
-        Identify vulnerabilities and evaluate risks
-        before they become threats.
-    </p>
+            <div class="contact-form__group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="emailAddress" placeholder="you@example.com" required autocomplete="email">
+            </div>
 
-    <h2>Cybersecurity Risk Assessment</h2>
-        <p>Protect your business from emerging threats.</p>
-</div>
+            <!-- phone number -->
+            <div class="contact-form__phone">
+              <label for="phone-number">Phone number</label>
+              <input type="tel" id="phone-number" name="phoneNumber" placeholder="+1 (242) 555-1234" autocomplete="tel" minlength="3" maxlength="25" required>
+            </div>
+
+            <!-- organization -->
+            <div class="contact-form__org">
+              <label for="organization">Organization</label>
+              <input type="text" id="organization" name="organization" autocomplete="organization" maxlength="100">
+            </div>
+
+            <!-- service of interest -->
+            <div class="contact-form__service-of-interest">
+              <label for="service-of-interest">Service of Interest</label>
+              <input type="text" id="service-of-interest" name="service" required>
+            </div>
+
+            <!-- message -->
+            <div class="contact-form__message">
+              <label for="message">Your message</label>
+              <textarea name="message" id="message" placeholder="Tell us how we can help your organization..." minlength="10" maxlength="2000" rows="6" required></textarea>
+            </div>
+          </form>
+        </div>
+        <aside class="contact-info">
+          <h2 class="contact-info__title"></h2>
+        </aside>
+      </div>
+     </section>
+  </main>
 </body>
 </html>
 

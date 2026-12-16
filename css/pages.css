@@ -267,7 +267,7 @@
 .why-us__card:hover {
   border-color: var(--color-cyan);
   box-shadow: 1px 1px 2px rgba(22, 184, 197, 0.20);
-  transform: translateY(-4px);
+  transform: translateY(-2px);
 }
 
 .why-us__icon {
@@ -432,7 +432,7 @@
 /* Learn more arrows movement and transition*/
 .services-preview__link:hover {
   color: var(--color-aqua);
-  transform: translateX(-2px);
+  transform: translateY(-2px);
 }
 .services-preview__link:hover .services-preview__link-text{
   text-decoration: underline;
@@ -443,11 +443,11 @@
 }
 
 .services-preview__link:hover i, .services-preview__all {
- transform: translateX(4px);
+ transform: translateY(2px);
 }
 
 .services-preview__link:active {
-  transform: translateY(2px);
+  transform: translateY(0);
   color: var(--color-cyan);
 }
 
