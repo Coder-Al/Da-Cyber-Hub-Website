@@ -1,3 +1,8 @@
+/* scrolling to correct location*/
+.services__card {
+    scroll-margin-top: 100px;
+}
+
 /* glow */
 .services-banner__title {
   animation:
